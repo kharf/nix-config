@@ -7,6 +7,7 @@
     home-manager.url = "github:nix-community/home-manager/release-26.05";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     sofka.url = "github:nklmilojevic/sofka";
+    nix-citizen.url = "github:LovingMelody/nix-citizen";
   };
 
   outputs = { nixpkgs, home-manager, ... }@inputs: {

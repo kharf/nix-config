@@ -4,7 +4,7 @@
     "messages_half_page_up": "ctrl+u",
     "messages_half_page_down": "ctrl+d"
   },
-  "default_agent": "lead",
+  "default_agent": "cloud-engineer",
   "agent": {
     "general": {
       "disable": true

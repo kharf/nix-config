@@ -1,15 +1,48 @@
-[colors.normal]
-black = "#262626"
-blue = "#33b1ff"
-cyan = "#3ddbd9"
-green = "#42be65"
-magenta = "#ee5396"
-red = "#ff7eb6"
-white = "#dde1e6"
-
 [colors.primary]
-background = "#161616"
-foreground = "#f2f4f8"
+background = "#201f26"
+foreground = "#ecebf0"
+dim_foreground = "#858392"
+bright_foreground = "#f7f6fb"
+
+[colors.cursor]
+text = "#201f26"
+cursor = "#ff60ff"
+
+[colors.vi_mode_cursor]
+text = "#201f26"
+cursor = "#8b75ff"
+
+[colors.selection]
+text = "#fffaf1"
+background = "#6b50ff"
+
+[colors.search.matches]
+foreground = "#201f26"
+background = "#8b75ff"
+
+[colors.search.focused_match]
+foreground = "#201f26"
+background = "#ff84ff"
+
+[colors.normal]
+black = "#2d2c36"
+red = "#ff60ff"
+green = "#12c78f"
+yellow = "#8b75ff"
+blue = "#6b50ff"
+magenta = "#ff60ff"
+cyan = "#8b75ff"
+white = "#bfbcc8"
+
+[colors.bright]
+black = "#4d4c57"
+red = "#ff84ff"
+green = "#68ffd6"
+yellow = "#ff84ff"
+blue = "#8b75ff"
+magenta = "#ff84ff"
+cyan = "#68ffd6"
+white = "#f7f6fb"
 
 [font]
 size = 15

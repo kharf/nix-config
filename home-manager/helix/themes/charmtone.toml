@@ -1,0 +1,110 @@
+"ui.background" = { bg = "pepper" }
+"ui.virtual.whitespace" = "iron"
+"ui.virtual.ruler" = { bg = "bbq" }
+"ui.virtual.indent-guide" = "char"
+"ui.virtual.inlay-hint" = { fg = "oyster", modifiers = ["italic"] }
+"ui.menu" = { fg = "sash", bg = "bbq" }
+"ui.menu.selected" = { fg = "butter", bg = "charple", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "hazy", bg = "char" }
+"ui.linenr" = { fg = "oyster", bg = "pepper" }
+"ui.linenr.selected" = { fg = "hazy", bg = "bbq", modifiers = ["bold"] }
+"ui.popup" = { fg = "sash", bg = "bbq" }
+"ui.window" = { fg = "char", bg = "pepper" }
+"ui.selection" = { bg = "char" }
+"ui.selection.primary" = { bg = "iron" }
+"ui.statusline" = { fg = "smoke", bg = "bbq" }
+"ui.statusline.inactive" = { fg = "squid", bg = "pepper" }
+"ui.statusline.normal" = { fg = "butter", bg = "charple", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "pepper", bg = "blush", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "pepper", bg = "dolly", modifiers = ["bold"] }
+"ui.statusline.separator" = "char"
+"ui.cursor" = { fg = "pepper", bg = "hazy" }
+"ui.cursor.primary" = { fg = "pepper", bg = "dolly" }
+"ui.cursor.insert" = { fg = "pepper", bg = "blush" }
+"ui.cursor.select" = { fg = "pepper", bg = "hazy" }
+"ui.cursor.match" = { fg = "blush", bg = "char", modifiers = ["bold", "underlined"] }
+"ui.cursorline.primary" = { bg = "bbq" }
+"ui.text" = "sash"
+"ui.text.focus" = { fg = "salt", modifiers = ["bold"] }
+"ui.text.inactive" = "squid"
+"ui.help" = { fg = "sash", bg = "bbq" }
+"ui.gutter" = { bg = "pepper" }
+"ui.bufferline" = { fg = "squid", bg = "pepper" }
+"ui.bufferline.active" = { fg = "butter", bg = "charple", modifiers = ["bold"] }
+
+"comment" = { fg = "squid", modifiers = ["italic"] }
+"keyword" = "charple"
+"keyword.control" = "dolly"
+"keyword.directive" = "hazy"
+"operator" = "smoke"
+"punctuation" = "smoke"
+"punctuation.delimiter" = "squid"
+"variable" = "sash"
+"variable.builtin" = "blush"
+"variable.parameter" = "smoke"
+"variable.other.member" = "sash"
+"type" = "julep"
+"type.builtin" = "julep"
+"function" = "blush"
+"function.builtin" = "dolly"
+"function.macro" = "dolly"
+"constructor" = "julep"
+"constant" = "hazy"
+"constant.numeric" = "bok"
+"constant.character.escape" = "dolly"
+"string" = "hazy"
+"string.regexp" = "blush"
+"attribute" = "hazy"
+"namespace" = "smoke"
+"label" = "dolly"
+"tag" = "dolly"
+"special" = "charple"
+
+"markup.heading" = { fg = "charple", modifiers = ["bold"] }
+"markup.heading.1" = { fg = "dolly", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "charple", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "hazy", modifiers = ["bold"] }
+"markup.list" = "hazy"
+"markup.bold" = { fg = "blush", modifiers = ["bold"] }
+"markup.italic" = { fg = "hazy", modifiers = ["italic"] }
+"markup.link.url" = { fg = "hazy", modifiers = ["underlined"] }
+"markup.link.text" = "blush"
+"markup.quote" = { fg = "smoke", modifiers = ["italic"] }
+"markup.raw" = "smoke"
+
+"diff.plus" = "julep"
+"diff.delta" = "hazy"
+"diff.minus" = "dolly"
+
+"diagnostic.error" = { underline = { color = "dolly", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "blush", style = "curl" } }
+"diagnostic.info" = { underline = { color = "hazy", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "squid", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+"error" = "dolly"
+"warning" = "blush"
+"info" = "hazy"
+"hint" = "squid"
+"debug" = "squid"
+
+[palette]
+pepper = "#201f26"
+bbq = "#2d2c36"
+char = "#3a3943"
+iron = "#4d4c57"
+oyster = "#605f6b"
+squid = "#858392"
+smoke = "#bfbcc8"
+sash = "#ecebf0"
+salt = "#f7f6fb"
+butter = "#fffaf1"
+
+charple = "#6b50ff"
+hazy = "#8b75ff"
+dolly = "#ff60ff"
+blush = "#ff84ff"
+julep = "#00ffb2"
+bok = "#68ffd6"
+guac = "#12c78f"
