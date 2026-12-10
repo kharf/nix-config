@@ -29,11 +29,13 @@
       experimental-features = "nix-command flakes";
       # Deduplicate and optimize nix store
       auto-optimise-store = true;
+      extra-substituters = [ "https://nkl-sofka.cachix.org" "https://nix-citizen.cachix.org" ];
+      extra-trusted-public-keys = [ "nkl-sofka.cachix.org-1:hLg9frFNJynrxe7SSBb/p6pbawlpZmG10bw+wLsTufw=" "nix-citizen.cachix.org-1:lPMkWc2X8XD4/7YPEEwXKKBg+SVbYTVrAaLA2wQTKCo=" ];
     };
   };
 
   # Kernel
-  boot.kernelPackages = pkgs.unstable.linuxPackages_latest;
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   # Bootloader.
   boot.loader = {
@@ -266,7 +268,7 @@
     bc
     unstable.presenterm
     cosign
-    unstable.brave
+    unstable.firefox
     unstable.kubectl
     unstable.kubectx
     unstable.kubent
@@ -309,8 +311,6 @@
     gpu-screen-recorder-gtk
     alsa-utils
     vlc
-    spotify
-    vesktop
     discord
     p7zip
     udiskie
@@ -328,12 +328,10 @@
     pciutils
     wineWow64Packages.staging
     winetricks
-    protontricks
     mangohud
     lutris
     unstable.umu-launcher
     local.bellum
-    local.battlenet
     local.bar
     unstable.vial
     usbutils
@@ -348,6 +346,7 @@
     unstable.openrazer-daemon
     polychromatic
     unstable.opencode
+    unstable.crush
     unstable.glow
     unstable.gotestsum
     unstable.kdePackages.okular
@@ -356,6 +355,16 @@
     unstable.kubebuilder
     inputs.sofka.packages.${pkgs.stdenv.hostPlatform.system}.sofka
     local.curseforge
+    xwayland-satellite
+    # extraEnvVars uses lib.strings.toShellVars without export; preCommands exports to umu-run
+    (inputs.nix-citizen.packages.${pkgs.stdenv.hostPlatform.system}.rsi-launcher-umu.override {
+      preCommands = ''
+        export PROTON_ENABLE_WAYLAND=1
+        export PROTON_FSR4_UPGRADE=1
+        export MANGOHUD=1
+        export MANGOHUD_CONFIG=fps_only=1,background_alpha=0
+      '';
+    })
   ];
 
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
@@ -376,6 +385,7 @@
       extraCompatPackages = with pkgs; [
         unstable.proton-ge-bin
       ];
+      protontricks.enable = true;
     };
     gamemode.enable = true;
     gpu-screen-recorder = {

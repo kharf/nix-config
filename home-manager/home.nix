@@ -20,6 +20,7 @@
     file = {
       ".config/niri/config.kdl".source = ./niri/config.kdl;
       ".config/fuzzel/fuzzel.ini".source = ./fuzzel/fuzzel.ini;
+      ".config/btop/themes/charmtone.theme".source = ./btop/charmtone.theme;
       ".config/btop/themes/oxocarbon_dark.theme".source = ./btop/oxocarbon_dark.theme;
       ".config/waybar/config".source = ./waybar/config;
       ".config/waybar/style.css".source = ./waybar/style.css;
@@ -29,6 +30,7 @@
       ".zshrc".source = ./zsh/zshrc;
       ".config/helix/config.toml".source = ./helix/config.toml;
       ".config/helix/languages.toml".source = ./helix/languages.toml;
+      ".config/helix/themes/charmtone.toml".source = ./helix/themes/charmtone.toml;
       ".config/helix/themes/oxocarbon.toml".source = ./helix/themes/oxocarbon.toml;
       ".config/k9s/skins/oxocarbon.yaml".source = ./k9s/skins/oxocarbon.yaml;
       ".config/k9s/config.yaml".source = ./k9s/config.yaml;
@@ -36,7 +38,9 @@
       ".config/jj/config.toml".source = ./jj/config.toml;
       ".config/opencode/opencode.json".source = ./opencode/opencode.json;
       ".config/opencode/agents".source = ./opencode/agents;
-      ".background-image".source = ./wallpaper/nixos-wallpaper.png;
+      ".config/crush/crushrc".source = ./crush/crushrc;
+      ".config/crush/cloud-engineer.md".source = ./crush/cloud-engineer.md;
+      ".background-image".source = ./wallpaper/purple-neon-lights.jpg;
     };
   };
 
