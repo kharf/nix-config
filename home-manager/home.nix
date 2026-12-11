@@ -40,6 +40,7 @@
       ".config/opencode/agents".source = ./opencode/agents;
       ".config/crush/crushrc".source = ./crush/crushrc;
       ".config/crush/cloud-engineer.md".source = ./crush/cloud-engineer.md;
+      ".config/crush/hooks".source = ./crush/hooks;
       ".background-image".source = ./wallpaper/purple-neon-lights.jpg;
     };
   };

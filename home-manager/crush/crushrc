@@ -3,3 +3,8 @@
 model large copilot/gemini-4-carbon --temperature 0.2
 option global-context-path ~/.config/crush/cloud-engineer.md
 permissions deny agent agent_dispatch agent_send agent_status agent_stop
+hook add PreToolUse \
+  --name allow-project-edits \
+  --matcher "^(edit|multiedit|write|lsp_replace_symbol)$" \
+  --command ~/.config/crush/hooks/allow-project-edits.sh
+
