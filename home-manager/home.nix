@@ -18,13 +18,11 @@
       x11.enable = true;
     };
     file = {
-      ".config/niri/config.kdl".source = ./niri/config.kdl;
-      ".config/fuzzel/fuzzel.ini".source = ./fuzzel/fuzzel.ini;
+      ".config/umbriel/config.toml".source = ./umbriel/config.toml;
+      ".config/noctalia/config.toml".source = ./noctalia/config.toml;
+      ".config/noctalia/palettes/charmtone.json".source = ./noctalia/palettes/charmtone.json;
       ".config/btop/themes/charmtone.theme".source = ./btop/charmtone.theme;
       ".config/btop/themes/oxocarbon_dark.theme".source = ./btop/oxocarbon_dark.theme;
-      ".config/waybar/config".source = ./waybar/config;
-      ".config/waybar/style.css".source = ./waybar/style.css;
-      ".config/mako/config".source = ./mako/config;
       ".alacritty.toml".source = ./alacritty/alacritty.toml;
       ".config/starship.toml".source = ./starship/starship.toml;
       ".zshrc".source = ./zsh/zshrc;

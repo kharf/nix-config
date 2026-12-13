@@ -1,0 +1,130 @@
+# ==============================================================================
+# Theme & Appearance (Charmtone)
+# https://docs.noctalia.dev/noctalia/theming/
+[theme]
+mode = "dark"
+shell_mode = "follow"
+source = "custom"
+custom_palette = "charmtone"
+sync_color_scheme = true
+
+[shell]
+font_family = "IosevkaTerm Nerd Font Mono"
+
+[shell.screenshot]
+directory = "~/Pictures/Screenshots"
+save_to_file = true
+copy_to_clipboard = true
+
+# ==============================================================================
+# Wallpaper
+# https://docs.noctalia.dev/noctalia/desktop/wallpaper/
+[wallpaper]
+enabled = true
+fill_mode = "crop"
+fill_color = "surface"
+
+[wallpaper.default]
+path = "/home/kharf/.background-image"
+
+# ==============================================================================
+# System Monitor & Calendar
+[system.monitor]
+enabled = true
+cpu_poll_seconds = 5.0
+memory_poll_seconds = 5.0
+disk_poll_seconds = 5.0
+
+[control_center.calendar]
+show_week_numbers = true
+
+# ==============================================================================
+# Bar
+# https://docs.noctalia.dev/noctalia/bar/
+[bar]
+order = ["default"]
+
+[bar.default]
+position = "top"
+layer = "top"
+reserve_space = true
+thickness = 34
+margin_ends = 0
+margin_edge = 0
+radius = 0
+concave_edge_corners = false
+padding = 10
+widget_spacing = 8
+font_family = "IosevkaTerm Nerd Font Mono"
+font_weight = 500
+capsule = true
+capsule_fill = "surface_container"
+capsule_radius = 6.0
+capsule_padding = 8.0
+
+start = ["workspaces"]
+center = ["clock-day", "clock", "clock-date"]
+end = ["volume", "ram", "cpu", "disk", "tray", "notifications", "control-center"]
+
+# ==============================================================================
+# Widgets
+[widget.workspaces]
+style = "minimal"
+show_labels = true
+label_source = "id"
+focused_color = "primary"
+occupied_color = "on_surface_variant"
+empty_color = "outline_variant"
+urgent_color = "error"
+
+[widget.clock-day]
+type = "clock"
+format = "{:%a}"
+show_tooltip = false
+
+[widget.clock]
+type = "clock"
+format = "{:%H:%M}"
+anchor = true
+tooltip_format = "{:%A, %B %d, %Y}"
+
+[widget.clock-date]
+type = "clock"
+format = "{:%m-%d}"
+tooltip_format = "{:%A, %B %d, %Y}"
+
+[widget.volume]
+device = "output"
+show_glyph = true
+show_label = true
+color = "secondary"
+mute_color = "error"
+
+[widget.ram]
+type = "sysmon"
+stat = "ram_used"
+visualization = "none"
+show_glyph = true
+show_value = true
+color = "tertiary"
+
+[widget.cpu]
+type = "sysmon"
+stat = "cpu_usage"
+visualization = "none"
+show_glyph = true
+show_value = true
+color = "#ff84ff"
+
+[widget.disk]
+type = "sysmon"
+stat = "disk_free"
+path = "/"
+visualization = "none"
+show_glyph = true
+show_value = true
+color = "primary"
+
+[widget.tray]
+drawer = false
+hide_passive = true

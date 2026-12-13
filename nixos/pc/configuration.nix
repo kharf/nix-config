@@ -8,6 +8,10 @@
 {
   imports = [
     ../hardware-configuration.nix
+    inputs.noctalia.nixosModules.default
+    inputs.umbriel.nixosModules.default
+    inputs.noctalia-greeter.nixosModules.default
+    inputs.luciole.nixosModules.default
   ];
 
   nixpkgs = {
@@ -29,8 +33,8 @@
       experimental-features = "nix-command flakes";
       # Deduplicate and optimize nix store
       auto-optimise-store = true;
-      extra-substituters = [ "https://nkl-sofka.cachix.org" "https://nix-citizen.cachix.org" ];
-      extra-trusted-public-keys = [ "nkl-sofka.cachix.org-1:hLg9frFNJynrxe7SSBb/p6pbawlpZmG10bw+wLsTufw=" "nix-citizen.cachix.org-1:lPMkWc2X8XD4/7YPEEwXKKBg+SVbYTVrAaLA2wQTKCo=" ];
+      extra-substituters = [ "https://nkl-sofka.cachix.org" "https://nix-citizen.cachix.org" "https://noctalia.cachix.org"];
+      extra-trusted-public-keys = [ "nkl-sofka.cachix.org-1:hLg9frFNJynrxe7SSBb/p6pbawlpZmG10bw+wLsTufw=" "nix-citizen.cachix.org-1:lPMkWc2X8XD4/7YPEEwXKKBg+SVbYTVrAaLA2wQTKCo=" "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" ];
     };
   };
 
@@ -158,11 +162,14 @@
     ];
   };
 
-  services.displayManager.gdm.enable = false;
-  services.displayManager = {
-    defaultSession = "niri";
-    sddm = {
-      enable = true;
+  services.displayManager.noctalia-greeter = {
+    enable = true;
+    settings = {
+      cursor = {
+        theme = "Bibata-Modern-Ice";
+        size = 24;
+        path = pkgs.bibata-cursors;
+      };
     };
   };
 
@@ -227,7 +234,6 @@
   programs.gnupg.agent = {
     enable = true;
     enableSSHSupport = true;
-    pinentryPackage = pkgs.pinentry-curses;
     settings = {
       default-cache-ttl-ssh = 60 * 60 * 12;
       max-cache-ttl-ssh = 60 * 60 * 12;
@@ -254,6 +260,8 @@
     user = "kharf";
     openFirewall = true;
   };
+
+  services.gvfs.enable = true;
 
   # List packages installed in system profile. To search, run:
   # $ nix search wget
@@ -338,9 +346,6 @@
     dnsmasq
     difftastic
     dyff
-    fuzzel
-    swaybg
-    swaylock
     wl-clipboard
     gamescope
     unstable.openrazer-daemon
@@ -351,11 +356,8 @@
     unstable.gotestsum
     unstable.kdePackages.okular
     unstable.kyverno
-    unstable.nautilus
     unstable.kubebuilder
     inputs.sofka.packages.${pkgs.stdenv.hostPlatform.system}.sofka
-    local.curseforge
-    xwayland-satellite
     # extraEnvVars uses lib.strings.toShellVars without export; preCommands exports to umu-run
     (inputs.nix-citizen.packages.${pkgs.stdenv.hostPlatform.system}.rsi-launcher-umu.override {
       preCommands = ''
@@ -367,8 +369,6 @@
     })
   ];
 
-  environment.sessionVariables.NIXOS_OZONE_WL = "1";
-
   programs = {
     zsh = {
       enable = true;
@@ -379,7 +379,7 @@
       startAgent = false;
       askPassword = "";
     };
-    nm-applet.enable = true;
+    nm-applet.enable = false;
     steam = {
       enable = true;
       extraCompatPackages = with pkgs; [
@@ -391,10 +391,9 @@
     gpu-screen-recorder = {
       enable = true;
     };
-    niri = {
-      enable = true;
-    };
-    waybar.enable = true;
+    noctalia.enable = true;
+    umbriel.enable = true;
+    luciole.enable = true;
     obs-studio = {
       enable = true;
       enableVirtualCamera = true; 
