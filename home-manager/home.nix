@@ -35,10 +35,15 @@
       ".config/sofka/config.toml".source = ./sofka/config.toml;
       ".config/jj/config.toml".source = ./jj/config.toml;
       ".config/opencode/opencode.json".source = ./opencode/opencode.json;
+      ".config/opencode/cli.json" = {
+        source = ./opencode/cli.json;
+        force = true;
+      };
       ".config/opencode/agents".source = ./opencode/agents;
-      ".config/crush/crushrc".source = ./crush/crushrc;
-      ".config/crush/cloud-engineer.md".source = ./crush/cloud-engineer.md;
-      ".config/crush/hooks".source = ./crush/hooks;
+      ".config/opencode/commands" = {
+        source = ./opencode/commands;
+        recursive = true;
+      };
       ".background-image".source = ./wallpaper/purple-neon-lights.jpg;
     };
   };

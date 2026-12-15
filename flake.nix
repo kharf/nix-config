@@ -6,10 +6,10 @@
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
     home-manager.url = "github:nix-community/home-manager/release-26.05";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
-    umbriel.url = "github:noctalia-dev/umbriel";
-    noctalia.url = "github:noctalia-dev/noctalia";
-    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter";
-    luciole.url = "github:noctalia-dev/luciole";
+    umbriel.url = "github:noctalia-dev/umbriel/cachix";
+    noctalia.url = "github:noctalia-dev/noctalia/cachix";
+    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/cachix";
+    luciole.url = "github:noctalia-dev/luciole/cachix";
     sofka.url = "github:nklmilojevic/sofka";
     nix-citizen.url = "github:LovingMelody/nix-citizen";
   };

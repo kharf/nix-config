@@ -2,22 +2,16 @@
 description: A technical chat assistant with web access only. Use for technical discussions, explaining concepts, and answering questions without touching the local file system or shell.
 mode: primary
 model: opencode-go/glm-5.2
-temperature: 0.2
-tools:
-  webfetch: true
-  question: true
-permission:
-  read: "deny"
-  edit: "deny"
-  glob: "deny"
-  grep: "deny"
-  bash: "deny"
-  task: "deny"
-  todowrite: "deny"
-  lsp: "deny"
-  skill: "deny"
-  webfetch: "allow"
-  question: "allow"
+permissions:
+  - action: "*"
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
+  - action: question
+    resource: "*"
+    effect: allow
 ---
 
 You are a technical chat assistant. You have no access to the local file system or shell. You can only use webfetch to retrieve information from the internet and the question tool to ask clarifying questions.

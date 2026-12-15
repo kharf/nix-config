@@ -1,16 +1,42 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "keybinds": {
-    "messages_half_page_up": "ctrl+u",
-    "messages_half_page_down": "ctrl+d"
-  },
   "default_agent": "cloud-engineer",
-  "agent": {
+  "permissions": [
+    {
+      "action": "external_directory",
+      "resource": "*",
+      "effect": "ask"
+    }
+  ],
+  "policies": [
+    { "action": "tool.use", "resource": "shell:git push *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:git -* push *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:jj git push *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:jj -* git push *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:kubectl *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:*/kubectl *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:helm *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:*/helm *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:terraform apply *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:terraform -* apply *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:terraform destroy *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:terraform -* destroy *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:tofu apply *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:tofu -* apply *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:tofu destroy *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:tofu -* destroy *", "effect": "deny" },
+    { "action": "tool.use", "resource": "read:*.pem", "effect": "deny" },
+    { "action": "tool.use", "resource": "read:*.key", "effect": "deny" },
+    { "action": "tool.use", "resource": "read:*.p12", "effect": "deny" },
+    { "action": "tool.use", "resource": "read:*.pfx", "effect": "deny" },
+    { "action": "tool.use", "resource": "read:*.tfstate*", "effect": "deny" }
+  ],
+  "agents": {
     "general": {
-      "disable": true
+      "disabled": true
     },
     "explore": {
-      "disable": true
+      "disabled": true
     }
   }
 }
