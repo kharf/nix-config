@@ -1,7 +1,7 @@
 ---
 description: Reviews diffs and code for correctness, regressions, security risks, and IaC traps without modifying files
 mode: subagent
-model: github-copilot/claude-sonnet-5.5#high
+model: github-copilot/claude-opus-5.5#high
 permissions:
   - action: "*"
     resource: "*"
