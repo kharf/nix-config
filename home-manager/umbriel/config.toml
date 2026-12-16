@@ -82,8 +82,7 @@ badge = "#ff60ffFF"
 "Mod+Shift+Slash" = { action = "cheatsheet-toggle", repeat = false }
 "Mod+T" = { action = "spawn alacritty", repeat = false }
 "Mod+B" = { action = "spawn firefox", repeat = false }
-"Mod+D" = { action = "spawn fuzzel", repeat = false }
-"Mod" = "spawn noctalia msg panel-toggle launcher"
+"Mod+D" = "spawn noctalia msg panel-toggle launcher"
 "Super+Alt+L" = { action = "spawn noctalia msg session lock", repeat = false }
 "Mod+O" = { action = "overview-toggle", repeat = false }
 "Mod+C" = { action = "window-close", repeat = false }

@@ -8,8 +8,8 @@ behavior = "drop"
 backend = "ssh"
 key = "/home/kharf/.ssh/signing.pub"
 
-[git]
-sign-on-push = true
+[revsets]
+git-sign-on-push = "~signed() & mine()"
 
 [templates]
 commit_trailers = '''
